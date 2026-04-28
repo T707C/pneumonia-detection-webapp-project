@@ -1,0 +1,6 @@
+/* Tailwind base — kept for any Tailwind utilities still used in other pages */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* The real design system lives in src/styles/index.css which is imported by main.jsx */
